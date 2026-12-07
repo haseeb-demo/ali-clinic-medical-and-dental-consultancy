@@ -1,0 +1,9 @@
+# /Ali Clinic Medical and Dental Consultancy/
+
+Canonical Origin: https://haseeb-demo.github.io/ali-clinic-medical-and-dental-consultancy
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/ali-clinic-medical-and-dental-consultancy/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/ali-clinic-medical-and-dental-consultancy/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/ali-clinic-medical-and-dental-consultancy/robots.txt): Crawler rules and permissions.
